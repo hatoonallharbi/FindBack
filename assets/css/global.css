@@ -1,0 +1,226 @@
+:root {
+    --primary: #d45703;
+    --primary-dark: #b84902;
+    --primary-light: #e66a1a;
+    --danger: #e74c3c;
+    --warning: #f39c12;
+    --dark: #2c3e50;
+    --light: #ecf0f1;
+    --white: #ffffff;
+    --gray: #95a5a6;
+    --border: #ddd;
+    --shadow: rgba(0,0,0,0.1);
+    --spacing: 20px;
+    --radius: 8px;
+    --transition: 0.3s;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f5f5f5;
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+.main-header {
+    background: var(--primary);
+    box-shadow: 0 2px 5px var(--shadow);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.main-header .header-content {
+    color: var(--white);
+}
+
+.main-header .logo {
+    color: var(--white);
+}
+
+.main-header .logo .icon {
+    color: var(--white);
+}
+
+.main-header .main-nav a {
+    color: var(--white);
+    display: flex;
+    align-items: center;
+}
+
+.main-header .main-nav a:hover {
+    background: rgba(255, 255, 255, 0.2);
+    color: var(--white);
+}
+
+.nav-link-login,
+.nav-link-register {
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.nav-link-login:hover,
+.nav-link-register:hover {
+    border-color: rgba(255, 255, 255, 0.8);
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px var(--spacing);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--primary);
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo .icon {
+    color: var(--primary);
+}
+
+.main-nav {
+    display: flex;
+    gap: var(--spacing);
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: var(--dark);
+    padding: 8px 16px;
+    border-radius: var(--radius);
+    transition: var(--transition);
+    border: 2px solid var(--primary);
+}
+
+.main-nav a:hover {
+    background: var(--primary);
+    color: var(--white);
+}
+
+.container {
+    max-width: 1200px;
+    margin: var(--spacing) auto;
+    padding: 0 var(--spacing);
+}
+
+.btn {
+    padding: 12px 24px;
+    border: none;
+    border-radius: var(--radius);
+    cursor: pointer;
+    font-size: 16px;
+    transition: var(--transition);
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: var(--white);
+}
+
+.btn-primary:hover {
+    background: var(--primary-dark);
+}
+
+.btn-danger {
+    background: var(--danger);
+    color: var(--white);
+}
+
+.btn-danger:hover {
+    opacity: 0.9;
+}
+
+.btn-secondary {
+    background: var(--gray);
+    color: var(--white);
+}
+
+.btn-secondary:hover {
+    opacity: 0.9;
+}
+
+.card {
+    background: var(--white);
+    padding: var(--spacing);
+    border-radius: var(--radius);
+    box-shadow: 0 2px 5px var(--shadow);
+    margin-bottom: var(--spacing);
+}
+
+.form-group {
+    margin-bottom: var(--spacing);
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    font-size: 16px;
+    font-family: inherit;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.alert {
+    padding: 12px var(--spacing);
+    border-radius: var(--radius);
+    margin-bottom: var(--spacing);
+}
+
+.alert-error {
+    background: #fee;
+    color: var(--danger);
+    border: 1px solid var(--danger);
+}
+
+.alert-success {
+    background: #efe;
+    color: var(--primary-dark);
+    border: 1px solid var(--primary);
+}
+
+.main-footer {
+    background: var(--primary);
+    color: var(--white);
+    text-align: center;
+    padding: var(--spacing);
+    margin-top: 40px;
+}
+
+/* Sidebar styles moved to dashboard.css - separate design */
+

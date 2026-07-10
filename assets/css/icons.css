@@ -1,0 +1,27 @@
+/* Icon sizing */
+.icon {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    vertical-align: middle;
+}
+
+.icon-nav {
+    width: 20px;
+    height: 20px;
+    margin-right: 8px;
+}
+
+.icon-login,
+.icon-register {
+    width: 18px;
+    height: 18px;
+    margin-right: 6px;
+}
+
+.icon-logo {
+    width: 32px;
+    height: 32px;
+    margin-right: 8px;
+}
+
